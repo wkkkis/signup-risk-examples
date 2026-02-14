@@ -14,4 +14,4 @@ During signup, send email + IP to the API and receive:
 - explainable reasons
 
 ### Try it
-👉 https://rapidapi.com/wkkkis/api/signup-risk-email-intelligence-api
+👉 https://rapidapi.com/iskhakiss/api/signup-risk-email-intelligence-api
